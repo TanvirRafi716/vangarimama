@@ -37,7 +37,6 @@
     <a href="https://vangarimama.vercel.app"><strong>🌐 Live Application</strong></a> ·
     <a href="#-key-features"><strong>✨ Features</strong></a> ·
     <a href="#-system-architecture--workflow"><strong>🏗️ Architecture</strong></a> ·
-    <a href="#-ui-showcase"><strong>📸 Screenshots</strong></a> ·
     <a href="#-getting-started"><strong>🚀 Getting Started</strong></a> ·
     <a href="https://github.com/TanvirRafi716/vangarimama/issues"><strong>🐛 Report Bug</strong></a>
   </p>
@@ -47,7 +46,7 @@
 ---
 
 <div align="center">
-  <img src="./static/images/vangari-app-preview.png" alt="Vangari Mama App Preview" width="100%" />
+  <img src="./media/git_ss/fullpage.png" alt="Vangari Mama Home Page" width="100%" />
 </div>
 
 ---
@@ -162,37 +161,6 @@ erDiagram
         text comment
     }
 ```
-
----
-
-## 📸 UI Showcase
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <strong>🏪 Seller Dashboard</strong><br/><br/>
-      <img src="./media/git_ss/sellerdashboard.png" alt="Seller Dashboard" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <strong>🛒 Buyer Dashboard</strong><br/><br/>
-      <img src="./media/git_ss/buyerdashboard.png" alt="Buyer Dashboard" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <strong>👤 User Profile & Account Management</strong><br/><br/>
-      <img src="./media/git_ss/profileview.png" alt="Profile View" width="85%" />
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><strong>🖼️ Click to expand Full Landing Page Preview</strong></summary>
-  <br/>
-  <div align="center">
-    <img src="./media/git_ss/fullpage.png" alt="Full Landing Page" width="90%" />
-  </div>
-</details>
 
 ---
 
